@@ -1,6 +1,6 @@
 ## Hi there, I'm Suhani 👋
 
-I'm an aspiring Business Analyst with a background in healthcare and a growing interest in data analytics.
+I'm an aspiring Data/Business Analyst with a background in healthcare and a growing interest in data analytics.
 
 📊 Learning data analytics and business analysis. Interested in exploring data, identifying trends and generating meaningful insights.
 
