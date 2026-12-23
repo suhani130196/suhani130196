@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi there, I'm Suhani 👋
 
 <!--
-**suhani130196/suhani130196** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring Business Analyst with a background in healthcare and a growing interest in data analytics.
 
-Here are some ideas to get you started:
+About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+📊 Learning data analytics and business analysis.
+
+📈 Interested in exploring data, identifying trends and generating meaningful insights.
+
+🚀 Building hands-on projects to strengthen my analytical and problem-solving skills.
+
+Tools & Skills
+
+Microsoft Excel | Power BI | SQL | Power Query | Data Analysis | Business Analysis
+
+I'm always learning and looking forward to connecting with fellow analytics enthusiasts!
 -->
